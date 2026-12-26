@@ -1,13 +1,10 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
-  "http://www.w3.org/TR/html4/strict.dtd">
-<html lang="ru">
+<!DOCTYPE html>
+<html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="description" content="Значения параметров noscript.* в about:config">
-<meta name="keywords" content="NoScript, noscript.surrogate, ABE, about:config">
-<meta name="robots" content="nofollow, noodp, noarchive, nocache">
-<meta name="yandex" content="none, noyaca">
+<meta name="robots" content="noindex, noarchive, nofollow">
 <meta name="referrer" content="no-referrer">
 <title>About:NoScript</title>
 <style type="text/css">
@@ -51,9 +48,7 @@ a:hover{color: #ff6914;}
 NS не добавляет свой параметр в about:config для<br>
 Дополнительно -> Доверенные -> «Разрешить использование &lt;A PING…&gt;»,<br>
 просто переключается browser.send_pings.
-
     </div>
-
 <p>
 <span class="bold">capability.policy.maonoscript.sites</span><br>
 Весь белый список (пользовательский, default, mandatory).<br>
@@ -97,7 +92,7 @@ WAN IP, но IP в Настройках отображаться не будет
 <span class="bold">noscript.ABE.notify.namedLoopback (1.9.5.5)</span><br>
 Набор правил SYSTEM перехватывает запросы к 127.0.0.1 для защиты от CSRF и XSS;<br>
 и если в hosts есть строки: <span class="italic">&lt; 127.0.0.1 bad.site.com &gt;</span>, то будут появляться уведомления ABE.<br>
- false — не показывать такие уведомления (всё-равно будут регистрироваться в консоли ошибок).<br>
+ false — не показывать такие уведомления (всё равно будут регистрироваться в консоли ошибок).<br>
  А для блокировки доменов в hosts лучше использовать 255.255.255.0<br>
 &nbsp;&nbsp;&nbsp;<a href="https://noscript.net/faq#qa8_1">https://noscript.net/faq#qa8_1</a>
 </p>
@@ -181,7 +176,7 @@ JavaScript-кода в адресной строке, даже если их и�
 Настройки -&gt; Дополнительно -&gt; Доверенные<br>
 «Расширенные копирование и вставка из внешнего буфера обмена»<br>
 (Options -&gt; Advanced -&gt; Trusted &quot;Allow rich text copy and paste from external clipboard&quot;)<br>
-Нужно, в основном, для работы кнопок «Копировать», «Вырезать», «Вставить» WYSYWYG редакторов.<br>
+Нужно, в основном, для работы кнопок «Копировать», «Вырезать», «Вставить» WYSYWYG-редакторов.<br>
 &nbsp;&nbsp;&nbsp;<a href="https://forums.informaction.com/viewtopic.php?p=11901#p11901">https://forums.informaction.com/viewtopic&hellip;#p11901</a><br>
 &nbsp;&nbsp;&nbsp;<a href="https://noscript.net/features#extraopts">https://noscript.net/features#extraopts</a> -&gt; Trusted<br>
 &nbsp;&nbsp;&nbsp;<a href="https://noscript.net/faq#qa3_8">https://noscript.net/faq#qa3_8</a><br>
@@ -282,7 +277,7 @@ javascript: и data: URL, введенных или вставленных в а
 <p>
 <span class="bold">noscript.autoReload</span><br>
 Включает/отключает автоперезагрузку при любом действии.<br>
-Настройки -&gt; Основные «Автоматически обновлять зависимые страницы при измененнии разрешений»<br>
+Настройки -&gt; Основные «Автоматически обновлять зависимые страницы при изменении разрешений»<br>
 (Options -&gt; General &quot;Automaticaly reload affected pages when permissions change&quot;)<br>
 &nbsp;&nbsp;&nbsp;<a href="https://noscript.net/faq#qa5_2">https://noscript.net/faq#qa5_2</a>
 </p>
@@ -294,7 +289,7 @@ false — при изменении разрешений перезагружа�
 </p>
 <p>
 <span class="bold">noscript.autoReload.allTabsOnGlobal</span><br>
-false — перезагружается только активная вкладка при глобальном разрешениии скриптов в Настройках.<br>
+false — перезагружается только активная вкладка при глобальном разрешении скриптов в Настройках.<br>
 (Белый список «Глобальное разрешение скриптов (опасно)»<br>
 (Whitelist &quot;Scripts Globally Allowed (dangerous)&quot;)).<br>
 &nbsp;&nbsp;&nbsp;<a href="https://noscript.net/faq#qa5_2">https://noscript.net/faq#qa5_2</a><br>
@@ -322,7 +317,7 @@ false — перезагружается только активная вкла�
 </p>
 <p>
 <span class="bold">noscript.autoReload.useHistory</span><br>
-«Использование внутрибраузерного эквивалента history.go(0), чтобы сделать чтобы сделать<br>
+«Использование внутрибраузерного эквивалента history.go(0), чтобы сделать <br>
 как можно больше из кэша».<br>
 &nbsp;&nbsp;&nbsp;<a href="http://forums.mozillazine.org/viewtopic.php?p=5708075#p5708075">http://forums.mozillazine.org/viewtopic&hellip;#p5708075</a>&nbsp;Giorgio&nbsp;Maone
 </p>
@@ -553,7 +548,7 @@ true — эмуляция &quot;frame busting&quot; для фреймов, гд�
 Отправляются синтетические события load и подавляются события error для<br>
 заблокированных скриптов, чтобы обойти средства обеспечения выполнения скриптов.<br>
 Эта функция инициирована по умолчанию только для загрузчика модулей Require.js,<br>
-но может быть полностью полностью настроена:<br>
+но может быть полностью настроена:<br>
 &nbsp;&nbsp;.enabled — on/off<br>
 &nbsp;&nbsp;.onlyRequireJS — true (по умолчанию) применяется только к скриптам,<br>
 инициированным Require.js<br>
@@ -610,7 +605,7 @@ true — эмуляция &quot;frame busting&quot; для фреймов, гд�
 например:<br>
 ^custombutton://<br>
 &nbsp;&nbsp;&nbsp;<a href="https://forum.mozilla-russia.org/viewtopic.php?pid=235967#p235967">https://forum.mozilla-russia.org/viewtopic.php?pid=235967#p235967</a>&nbsp;Infocatcher<br>
-e2dk<br>
+ed2k<br>
 &nbsp;&nbsp;&nbsp;<a href="http://forums.mozillazine.org/viewtopic.php?p=3375377#p3375377">http://forums.mozillazine.org/viewtopic&hellip;#p3375377</a>&nbsp;Giorgio&nbsp;Maone
 </p>
 <p>
@@ -646,7 +641,7 @@ IFRAMEs, встроенные в недоверенные страницы, вс
 IFRAMEs, встроенные в доверенные страницы, блокируются, если пытаются загрузить<br>
 содержимое из недоверенных сайтов.<br>
 Когда ограничение применяется и к доверенным сайтам, IFRAME может быть загружен,<br>
-если это не загрузка содержимого из того же сайта что и его родитель.<br>
+если это не загрузка содержимого с того же сайта, что и его родитель.<br>
 &nbsp;&nbsp;&nbsp;<a href="https://noscript.net/faq#iframe">https://noscript.net/faq#iframe</a>
 <br>
 </p>
@@ -752,7 +747,7 @@ META перенаправления часто используются для �
 <p>
 <span class="bold">noscript.hideOnUnloadRegExp</span><br>
 Код, контролируемый данным параметром, срабатывает при наступлении события <a href="https://developer.mozilla.org/ru/docs/Using_Firefox_1.5_caching#pagehide_event">pagehide</a>.<br>
-Перечисленные типы содержимого скрываются с помощью CSS и заменяются на dummy объект<br>
+Перечисленные типы содержимого скрываются с помощью CSS и заменяются на dummy-объект<br>
 перед уходом со страницы или закрытием вкладки. (&quot;It is hiding an object with CSS and stick<br>
 in a dummy object as well. This code is called on the <a href="https://developer.mozilla.org/en-US/Firefox/Releases/1.5/Using_Firefox_1.5_caching#pagehide_event">&quot;pagehide&quot; event</a>.<br>
 The pref is a regex specifying which embedding MIME types to hide and replace by dummy<br>
@@ -945,7 +940,6 @@ false — ничего не делать.<br>
 <span class="bold">noscript.notify.hide</span><br>
 Настройки -&gt; Уведомления «Скрывать сообщения после X секунд»<br>
 (Options -&gt; Notifications &quot;Hide after X seconds&quot;)
-
 </p>
 <p>
 <span class="bold">noscript.notify.hidePermanent</span><br>
@@ -1015,7 +1009,7 @@ false — при скрытии заблокированного элемент�
 Каким должно быть значение noscript.proxiedDNS, чтобы избежать утечки DNS?<br>
 — 0 наиболее строгие ограничения, это означает что NoScript не пытается выполнять<br>
 какие-либо разрешения DNS, если подключение идет через прокси.<br>
-1 предотвращение прямого разрешения DNS, если вы используете прокси SOCK5.<br>
+1 предотвращение прямого разрешения DNS, если вы используете прокси SOCKS5.<br>
 2 выполняет DNS-запросы когда это необходимо, независимо от настройки прокси-сервера».<br>
 &nbsp;&nbsp;&nbsp;<a href="https://forums.informaction.com/viewtopic.php?p=4458#p4458">https://forums.informaction.com/viewtopic&hellip;#p4458</a>&nbsp;Giorgio&nbsp;Maone
 </p>
@@ -1253,7 +1247,7 @@ false — перезагрузка страницы после клика в д�
 &nbsp;&nbsp;&nbsp;<a href="https://forum.mozilla-russia.org/viewtopic.php?pid=414014#p414014">https://forum.mozilla-russia.org/viewtopic&hellip;#p414014</a>&nbsp;iDev.Pi
 </p>
 <p>
-<span class="bold">noscript.surrogates.debug (1.9.9.98rc4)</span><br>
+<span class="bold">noscript.surrogate.debug (1.9.9.98rc4)</span><br>
 Отображение в консоли ошибок, вызванных срабатыванием суррогатов.<br>
 (только ошибок, а не всех срабатываний).
 </p>
@@ -1368,7 +1362,7 @@ no prefix, @, ! <a href="https://forums.informaction.com/viewtopic.php?p=18370#p
 </p>
 <p>
 <span class="bold">noscript.temp</span><br>
-Cписок временно разрешённых сайтов.
+Список временно разрешённых сайтов.
 </p>
 <p>
 <span class="bold">noscript.tempGlobal (1.1.8.3)</span><br>
@@ -1410,7 +1404,6 @@ false — постоянно запретить/разрешить докуме�
 Защита от ошибки 319004 (DOS атаки), в т.ч. на whitelisted сайтах.<br>
 С v 2.0.9.8 также сокращение URL placeholder’ов подсказок в строке запроса<br>
 для удобства читаемости.<br>
-
 </p>
 <p>
 <span class="bold">noscript.truncateTitleLen</span><br>
@@ -1511,9 +1504,7 @@ true — обход anti-XSS для временно разрешённых.<br>
 <!--/noindex-->
   </div>
 </div>
-
       <div class="footerbg">
-
 Хотелось бы выразить благодарность:<br>
 <span class="bold"><a style="text-decoration:none" href="https://forum.mozilla-russia.org/profile.php?id=48107">iDev.Pi</a></span> и <span class="bold"><a style="text-decoration:none" href="https://forum.mozilla-russia.org/profile.php?id=9723">Lain_13</a></span> — за помощь с ABE;<br>
 <span class="bold"><a style="text-decoration:none" href="https://forum.mozilla-russia.org/profile.php?id=45414">okkamas_knife</a></span>, <span class="bold"><a style="text-decoration:none" href="https://forum.mozilla-russia.org/profile.php?id=62696">turbot</a></span>, 
@@ -1525,7 +1516,6 @@ true — обход anti-XSS для временно разрешённых.<br>
 <span class="bold"><a style="text-decoration:none" href="https://forums.informaction.com/memberlist.php?mode=viewprofile&amp;u=181509">barbaz</a></span>,
 <span class="bold"><a style="text-decoration:none" href="https://forum.mozilla-russia.org/profile.php?id=17449">Infocatcher</a></span>
  — за разъяснение смысла сложных для понимания вещей.<br>
-
 <div style="display:inline-block" id="fdleft">
 updated:&nbsp;2020.01.28
 </div>
@@ -1533,10 +1523,7 @@ updated:&nbsp;2020.01.28
 <a href="https://github.com/chico-gordo/chico-gordo.github.io/blob/master/LICENSE.md"><img
 src=
 "data:image/png;base64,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" alt="Image of GFDL"></a>
-
 </div>
-
       </div>
-
 </body>
 </html>
